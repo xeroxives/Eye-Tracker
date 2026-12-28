@@ -1,0 +1,21 @@
+﻿################################################################################
+# Данный GITIGNORE-файл был автоматически создан Microsoft(R) Visual Studio.
+################################################################################
+
+/.vs
+/bin/Release
+/Debug
+/Eye-Tracker.CORE/Debug
+/Eye-Tracker.CORE/x64/Debug
+/Eye-Tracker.WPF/bin/Release/net8.0-windows
+/Eye-Tracker.WPF/obj
+/obj/Eye-Tracker.CORE/Release
+/x64/Debug
+/analyze.ps1
+/fix_br — копия.csv
+/fix_br.csv
+/fix_center — копия.csv
+/fix_center.csv
+/fix_tl — копия.csv
+/fix_tl.csv
+/gaze.csv

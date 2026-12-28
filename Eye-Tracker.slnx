@@ -1,0 +1,9 @@
+<Solution>
+  <Configurations>
+    <Platform Name="Any CPU" />
+    <Platform Name="x64" />
+    <Platform Name="x86" />
+  </Configurations>
+  <Project Path="Eye-Tracker.CORE/Eye-Tracker.CORE.vcxproj" Id="760c7243-bd25-4724-9ce2-5932e51ca071" />
+  <Project Path="Eye-Tracker.WPF/Eye-Tracker.WPF.csproj" Id="c0129d35-6937-4d9c-ba17-c0c46932d330" />
+</Solution>

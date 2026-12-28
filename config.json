@@ -1,0 +1,120 @@
+{
+  "calibration": {
+    "H_res": [
+      [
+        1.0,
+        0.0,
+        0.0
+      ],
+      [
+        0.0,
+        1.0,
+        0.0
+      ],
+      [
+        0.0,
+        0.0,
+        1.0
+      ]
+    ],
+    "H_static": [
+      [
+        28049.539461742133,
+        30290.450094331864,
+        -1790.3199501389454
+      ],
+      [
+        -3781.65899855675,
+        -59832.19263857119,
+        -6760.521972804688
+      ],
+      [
+        -2.1871564835579482,
+        49.553567466785296,
+        1.0
+      ]
+    ],
+    "ear_base": 0.3623279929161072,
+    "f_anchor": [
+      0.04069617763161659,
+      -0.09126583486795425
+    ],
+    "ipd_map": [
+      271.0135192871094,
+      273.9083557128906,
+      274.7331237792969,
+      272.57843017578125,
+      274.68218994140625,
+      273.7236022949219,
+      272.3414001464844,
+      273.3353576660156,
+      274.014892578125
+    ],
+    "ref_face": [
+      681.275390625,
+      276.9206848144531
+    ]
+  },
+  "cameras": [
+    {
+      "device_index": 1,
+      "distortion_coeffs": [
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "fps_target": 30,
+      "id": 0,
+      "intrinsic_matrix": [
+        [
+          900,
+          0,
+          640
+        ],
+        [
+          0,
+          900,
+          360
+        ],
+        [
+          0,
+          0,
+          1
+        ]
+      ],
+      "orientation_roll_deg": 0,
+      "placement_preset": "bottom_center",
+      "resolution": [
+        1280,
+        720
+      ]
+    }
+  ],
+  "geometry": {
+    "depth_compensation_enabled": false,
+    "screen_dims_px": [
+      1920,
+      1080
+    ],
+    "screen_dpi": 96,
+    "translational_compensation_enabled": false
+  },
+  "mode": "mono",
+  "tracking_params": {
+    "confidence_threshold": 0.5,
+    "detector_model_path": "models/face_detection_yunet.onnx",
+    "fallback_enabled": true,
+    "head_pose_method": "heuristic",
+    "model_path": "models/face_mesh_iris.onnx",
+    "smoothing_alpha": 0.12
+  },
+  "version": 1,
+  "visual_overlay": {
+    "color_hex": "#00FF88",
+    "opacity": 0.9,
+    "radius_px": 12,
+    "style": "circle"
+  }
+}
